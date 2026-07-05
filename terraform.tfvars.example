@@ -1,0 +1,7 @@
+# Replace with your public IP in CIDR form.
+allowed_ssh_cidr = "203.0.113.10/32"
+
+# Optional overrides
+# aws_region = "ap-south-1"
+# instance_type = "t2.micro"
+# key_name = "dev-key"
